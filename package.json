@@ -1,0 +1,12 @@
+{
+  "name": "dearme-companion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal companion and reminder assistant powered by Groq.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
